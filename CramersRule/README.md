@@ -24,3 +24,6 @@
 - Round solutions to a specific number of decimal places.
 - Handle systems with no solution or infinitely many solutions.
 - Improve the output formatting.
+
+# Reflection
+This project helped me improve my problem-solving and math skills using Python. I learned how to use variables, functions, and calculations to solve systems of equations. It also helped me understand how programming can be used to apply mathematical concepts.
