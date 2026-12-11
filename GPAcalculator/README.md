@@ -24,3 +24,6 @@
 - Display the GPA with a letter grade.
 - Allow users to edit or remove courses.
 - Improve the display of course information.
+
+# Reflection
+This project helped me understand how to use classes and objects to organize information. I learned how to validate user input, work with lists, and create functions to calculate GPA. It also improved my understanding of how Python can be used to solve real-life problems.
